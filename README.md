@@ -302,7 +302,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 If you use G2PT, please cite:
 
-> Lee I, Wallace ZS, Wang Y, Park S, Nam H, Majithia AR, Ideker T. **A genotype-phenotype transformer to assess and explain polygenic risk.** bioRxiv. 2025. [doi:10.1101/2024.10.23.619940](https://doi.org/10.1101/2024.10.23.619940); [PMID:40291728](https://pubmed.ncbi.nlm.nih.gov/40291728/).
+> Lee I, Wallace Z, Wang Y, Park S, Nam H, Majithia AR, Ideker T. **G2PT: a genotype–phenotype transformer to assess and explain polygenic risk.** Genome Biology. 2026;27:520. [doi:10.1186/s13059-026-04327-0](https://doi.org/10.1186/s13059-026-04327-0).
 
 The archived software release is available from [Zenodo (doi:10.5281/zenodo.19713271)](https://doi.org/10.5281/zenodo.19713271).
 
