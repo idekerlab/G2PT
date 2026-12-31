@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use G2PT, please cite the Genome Biology article below."
+type: software
+title: "G2PT: Genotype-to-Phenotype Transformer"
+authors:
+  - name: "G2PT contributors"
+repository-code: "https://github.com/idekerlab/G2PT"
+doi: "10.5281/zenodo.19713271"
+preferred-citation:
+  type: article
+  title: "G2PT: a genotype–phenotype transformer to assess and explain polygenic risk"
+  authors:
+    - family-names: Lee
+      given-names: Ingoo
+    - family-names: Wallace
+      given-names: Zachary
+    - family-names: Wang
+      given-names: Yuqi
+    - family-names: Park
+      given-names: Sungjoon
+    - family-names: Nam
+      given-names: Hojung
+    - family-names: Majithia
+      given-names: "Amit R."
+    - family-names: Ideker
+      given-names: Trey
+  journal: Genome Biology
+  year: 2026
+  volume: 27
+  start: 520 # Article number
+  date-published: "2026-12-30"
+  doi: "10.1186/s13059-026-04327-0"
+  url: "https://doi.org/10.1186/s13059-026-04327-0"
